@@ -1,0 +1,145 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background: linear-gradient(135deg, #e0f2fe, #eef2ff);
+  font-family: Arial, Helvetica, sans-serif;
+  color: #172033;
+}
+
+.card {
+  width: 100%;
+  max-width: 440px;
+  padding: 30px;
+  background: white;
+  border-radius: 18px;
+  box-shadow: 0 12px 35px rgba(30, 41, 59, 0.12);
+  text-align: center;
+}
+
+.icon {
+  width: 58px;
+  height: 58px;
+  margin: 0 auto 12px;
+  display: grid;
+  place-items: center;
+  border-radius: 14px;
+  background: #dbeafe;
+  color: #1d4ed8;
+  font-size: 34px;
+}
+
+h1 {
+  margin: 0 0 10px;
+  font-size: 27px;
+}
+
+.intro,
+.note {
+  color: #64748b;
+  line-height: 1.5;
+  font-size: 14px;
+}
+
+form {
+  margin-top: 24px;
+  text-align: left;
+}
+
+label {
+  display: block;
+  font-weight: 700;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+textarea {
+  width: 100%;
+  resize: vertical;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 9px;
+  font: inherit;
+}
+
+textarea:focus {
+  outline: 2px solid #93c5fd;
+  border-color: #2563eb;
+}
+
+button {
+  width: 100%;
+  margin-top: 12px;
+  border: 0;
+  border-radius: 9px;
+  padding: 13px 16px;
+  background: #1d4ed8;
+  color: white;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+button:hover:not(:disabled) {
+  filter: brightness(0.94);
+}
+
+button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.result {
+  display: grid;
+  place-items: center;
+  min-height: 220px;
+  margin-top: 20px;
+  padding: 18px;
+  border: 1px dashed #cbd5e1;
+  border-radius: 12px;
+  background: #f8fafc;
+}
+
+#qrcode {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  background: white;
+}
+
+#qrcode img,
+#qrcode canvas {
+  max-width: 100%;
+  height: auto;
+}
+
+#message {
+  min-height: 20px;
+  margin: 12px 0 0;
+  color: #b91c1c;
+  font-size: 13px;
+}
+
+.download {
+  background: #0f766e;
+}
+
+.note {
+  margin-bottom: 0;
+}
+
+@media (max-width: 480px) {
+  .card {
+    padding: 22px;
+  }
+
+  h1 {
+    font-size: 23px;
+  }
+}
